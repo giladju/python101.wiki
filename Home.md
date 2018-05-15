@@ -1,1 +1,1 @@
-[link to open issues](open issues)
+[link to open issues](Python101---Open-Issues)
