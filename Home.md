@@ -1,1 +1,1 @@
-Welcome to the python101 wiki!
+[link to open issues](open issues)
